@@ -1,0 +1,19 @@
+plugins {
+    id 'org.springframework.boot' version '3.5.10'
+}
+
+dependencies {
+    implementation project(':order-module')
+    implementation project(':inventory')
+
+    implementation 'org.springframework.boot:spring-boot-starter'
+    runtimeOnly 'com.h2database:h2'
+    compileOnly 'org.projectlombok:lombok'
+    annotationProcessor 'org.projectlombok:lombok'
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}
