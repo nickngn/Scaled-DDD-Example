@@ -4,7 +4,7 @@ plugins {
 
 dependencies {
     implementation project(':order-module')
-    implementation project(':inventory')
+    implementation project(':inventory-module')
 
     implementation 'org.springframework.boot:spring-boot-starter'
     runtimeOnly 'com.h2database:h2'

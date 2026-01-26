@@ -2,5 +2,5 @@ rootProject.name = 'hexa2'
 
 include 'application-bootstrap'
 include 'order-module'
-include 'inventory'
+include 'inventory-module'
 include 'core-module'
