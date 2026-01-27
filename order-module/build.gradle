@@ -8,6 +8,7 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
 
     implementation project(':inventory-module')
+    implementation project(':payment-module')
     implementation project(':core-module')
 
     compileOnly 'org.projectlombok:lombok'
